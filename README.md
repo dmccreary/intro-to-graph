@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![vis-network](https://img.shields.io/badge/vis--network-visualization-orange)](https://visjs.org/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
-[![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/claude-skills)
+[![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ## View the Live Site
@@ -292,7 +292,7 @@ intro-to-graph/
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for the live site
 - **[Claude AI](https://claude.ai)** - AI-assisted content generation and intelligent textbook development
 - **[Claude Code](https://claude.ai/code)** - Agentic coding assistant for textbook construction
-- **[Claude Skills](https://github.com/dmccreary/claude-skills)** - Reusable AI workflows for educational content
+- **[Claude Skills](https://github.com/dmccreary/ibook-skills)** - Reusable AI workflows for educational content
 
 ## Reporting Issues
 
