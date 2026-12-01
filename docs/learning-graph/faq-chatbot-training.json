@@ -264,7 +264,7 @@
       "difficulty": "hard",
       "concepts": ["Graph Neural Networks", "Graph Embeddings", "Machine Learning"],
       "keywords": ["GNN", "neural networks", "machine learning", "deep learning"],
-      "source_links": ["docs/glossary.md#graph-neural-networks", "docs/chapters/12-advanced-topics-distributed-systems/index.md"],
+      "source_links": ["docs/glossary.md#graph-neural-networks", "docs/chapters/14-advanced-topics-distributed-systems/index.md"],
       "has_example": true,
       "word_count": 89
     },
@@ -277,7 +277,7 @@
       "difficulty": "hard",
       "concepts": ["Distributed Graph Databases", "Graph Partitioning", "Scalability"],
       "keywords": ["distributed", "partitioning", "scalability", "sharding"],
-      "source_links": ["docs/glossary.md#distributed-graph-databases", "docs/chapters/12-advanced-topics-distributed-systems/index.md"],
+      "source_links": ["docs/glossary.md#distributed-graph-databases", "docs/chapters/14-advanced-topics-distributed-systems/index.md"],
       "has_example": true,
       "word_count": 90
     }

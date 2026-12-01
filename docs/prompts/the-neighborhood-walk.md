@@ -15,7 +15,7 @@ The drawing descriptions must use the following format:
 
 ## Panel N: Title
 
-![Summary Text](panel-01.png)
+![Summary Text](../stories/neighborhood-walk/panel-01.png)
 <details>
 
  <summary>Title</summary>
@@ -48,7 +48,7 @@ Split scene showing two adjacent houses in a cheerful suburban neighborhood. On 
 </details>
 
 ## Panel 2: The Wall of Rules
-![](./panel-02.png)
+![](../stories/neighborhood-walk/panel-02.png)
 <details>
  <summary>The Wall of Rules</summary>
 Panel 2

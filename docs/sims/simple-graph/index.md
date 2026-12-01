@@ -90,4 +90,4 @@ This simple graph demonstrates fundamental graph database concepts:
 
 ## See Also
 
-- [Learning Graph](../learning-graph/index.md) - A more complex graph showing concept relationships
+- [Learning Graph](../../learning-graph/index.md) - A more complex graph showing concept relationships

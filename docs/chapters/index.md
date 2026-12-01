@@ -1,6 +1,6 @@
 # Chapters
 
-This textbook is organized into 12 chapters covering 200 concepts in graph databases.
+This textbook is organized into 13 chapters covering 200 concepts in graph databases.
 
 ## Chapter Overview
 
@@ -26,7 +26,9 @@ This textbook is organized into 12 chapters covering 200 concepts in graph datab
 
 11. [Financial, Healthcare, and Regulatory Applications](11-financial-healthcare-regulatory/index.md) - Explores domain-specific applications in finance, healthcare, and regulatory compliance.
 
-12. [Advanced Topics and Distributed Systems](12-advanced-topics-distributed-systems/index.md) - Covers distributed graph databases, real-time analytics, and capstone project design.
+13. [Why Graph Databases Can Use Much Less Power Than Distributed Rule Engines](13-graph-rule-engines/index.md) - Compares the energy and architectural cost of in-memory graph traversal against distributed rule engines.
+
+14. [Advanced Topics and Distributed Systems](14-advanced-topics-distributed-systems/index.md) - Covers distributed graph databases, real-time analytics, and capstone project design.
 
 ## How to Use This Textbook
 

@@ -1,9 +1,11 @@
 ---
 title: Intro to Graph Databases
 description: An interactive intelligent textbook covering an introduction to graph databases with MicroSims.
-image: img/cover-social-media.png
-og:image: img/cover-social-media.png
-twitter:image: img/cover-social-media.png
+image: img/cover.png
+og:image: img/cover.png
+twitter:image: img/cover.png
+social:
+    cards: false
 hide:
     toc
 ---

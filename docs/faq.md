@@ -26,7 +26,7 @@ You should have prior coursework in databases or data modeling (recommended), ba
 
 The course runs for 14 weeks and is worth 3 credits. It begins with foundational concepts (data modeling, NoSQL systems, and the LPG model), progresses through query languages and performance optimization, explores real-world applications across multiple industries, and culminates in a capstone project where you build an end-to-end graph application. Each chapter includes concepts from the learning graph, practical examples, and connections to real business problems.
 
-**See:** [Course Description](course-description.md#sample-outline-14-weeks) | [Learning Graph](learning-graph/learning-graph-vis.md)
+**See:** [Course Description](course-description.md#sample-outline-14-weeks) | [Learning Graph](sims/graph-viewer/index.md)
 
 ### What will I be able to do after completing this course?
 
@@ -64,15 +64,15 @@ Absolutely! Graph databases are increasingly important in AI applications. You'l
 
 ### How do I navigate the textbook and learning graph?
 
-The textbook follows a logical progression from foundational concepts to advanced applications. Use the [Learning Graph Visualizer](learning-graph/learning-graph-vis.md) to explore concept dependencies—concepts on the left are foundational, while those on the right build on multiple prerequisites. Each chapter lists the concepts it covers, making it easy to track your progress. The glossary provides quick reference for all 200 core terms.
+The textbook follows a logical progression from foundational concepts to advanced applications. Use the [Learning Graph Visualizer](sims/graph-viewer/index.md) to explore concept dependencies—concepts on the left are foundational, while those on the right build on multiple prerequisites. Each chapter lists the concepts it covers, making it easy to track your progress. The glossary provides quick reference for all 200 core terms.
 
-**See:** [Learning Graph](learning-graph/learning-graph-vis.md) | [Glossary](glossary.md)
+**See:** [Learning Graph](sims/graph-viewer/index.md) | [Glossary](glossary.md)
 
 ### What is the learning graph?
 
 The learning graph is a directed acyclic graph (DAG) representing the 200 core concepts in this course and their prerequisite relationships. An edge from concept A to concept B means "A depends on understanding B first." This structure ensures you learn concepts in the optimal order, building on previous knowledge. The graph organizes concepts into 12 taxonomies including Foundation Concepts, Graph Data Model, Query Languages, Performance, Algorithms, and industry applications.
 
-**See:** [Learning Graph Visualizer](learning-graph/learning-graph-vis.md) | [Glossary: Concept Dependency Graphs](glossary.md#concept-dependency-graphs)
+**See:** [Learning Graph Visualizer](sims/graph-viewer/index.md) | [Glossary: Concept Dependency Graphs](glossary.md#concept-dependency-graphs)
 
 ## Core Concepts
 
@@ -170,7 +170,7 @@ The CAP theorem states that distributed systems can guarantee at most two of thr
 
 **Example:** TigerGraph distributes graphs across multiple servers, accepting temporary inconsistencies during network partitions to maintain availability.
 
-**See:** [Glossary: CAP Theorem](glossary.md#cap-theorem) | [Chapter 12: Distributed Systems](chapters/12-advanced-topics-distributed-systems/index.md)
+**See:** [Glossary: CAP Theorem](glossary.md#cap-theorem) | [Chapter 14: Distributed Systems](chapters/14-advanced-topics-distributed-systems/index.md)
 
 ### What is hop count?
 
@@ -210,7 +210,7 @@ A concept dependency graph is a directed graph showing prerequisite relationship
 
 **Example:** In the learning graph, "Multi-Hop Queries" depends on "Traversal" and "Graph Query," which depend on "Edges" and "Nodes," ensuring you learn basics before advanced topics.
 
-**See:** [Glossary: Concept Dependency Graphs](glossary.md#concept-dependency-graphs) | [Learning Graph](learning-graph/learning-graph-vis.md)
+**See:** [Glossary: Concept Dependency Graphs](glossary.md#concept-dependency-graphs) | [Learning Graph](sims/graph-viewer/index.md)
 
 ## Technical Detail Questions
 
@@ -316,7 +316,7 @@ Graph embeddings are techniques mapping nodes or substructures to vectors in con
 
 **Example:** Node2Vec creates 128-dimensional vectors for users where similar users (by network position and behavior) have nearby vectors, powering recommendation systems that find "users like you."
 
-**See:** [Glossary: Graph Embeddings](glossary.md#graph-embeddings) | [Chapter 12: Advanced Topics](chapters/12-advanced-topics-distributed-systems/index.md)
+**See:** [Glossary: Graph Embeddings](glossary.md#graph-embeddings) | [Chapter 14: Advanced Topics](chapters/14-advanced-topics-distributed-systems/index.md)
 
 ### What is LDBC SNB benchmark?
 
@@ -440,7 +440,7 @@ For **vertical scaling** (single server): optimize schema, add indexes, minimize
 
 **Example:** Partition social network by geography or community detection results, keeping friend groups on the same partition to minimize distributed traversals.
 
-**See:** [Chapter 12: Distributed Systems](chapters/12-advanced-topics-distributed-systems/index.md) | [Glossary: Scalability](glossary.md#scalability)
+**See:** [Chapter 14: Distributed Systems](chapters/14-advanced-topics-distributed-systems/index.md) | [Glossary: Scalability](glossary.md#scalability)
 
 ### When should I use graph algorithms vs graph queries?
 
@@ -482,7 +482,7 @@ Graph Neural Networks are deep learning architectures that operate on graph-stru
 
 **Example:** A GNN predicts whether molecules are toxic by learning from molecular graphs where atoms are nodes and bonds are edges, aggregating chemical properties from neighboring atoms.
 
-**See:** [Glossary: Graph Neural Networks](glossary.md#graph-neural-networks) | [Chapter 12: Advanced Topics](chapters/12-advanced-topics-distributed-systems/index.md)
+**See:** [Glossary: Graph Neural Networks](glossary.md#graph-neural-networks) | [Chapter 14: Advanced Topics](chapters/14-advanced-topics-distributed-systems/index.md)
 
 ### How do distributed graph databases work?
 
@@ -490,7 +490,7 @@ Distributed graph databases partition large graphs across multiple servers using
 
 **Example:** A billion-edge social network is partitioned across 50 servers using community detection to keep friend groups together, minimizing distributed queries for friend-of-friend operations.
 
-**See:** [Glossary: Distributed Graph Databases](glossary.md#distributed-graph-databases) | [Chapter 12](chapters/12-advanced-topics-distributed-systems/index.md)
+**See:** [Glossary: Distributed Graph Databases](glossary.md#distributed-graph-databases) | [Chapter 14](chapters/14-advanced-topics-distributed-systems/index.md)
 
 ### What is graph partitioning?
 
@@ -498,7 +498,7 @@ Graph partitioning divides large graphs into smaller sections distributed across
 
 **Example:** Partition by user geography: US users on servers 1-20, European users on 21-40, Asian users on 41-60. Most friend relationships stay within regions, minimizing cross-partition traversals.
 
-**See:** [Glossary: Graph Partitioning](glossary.md#graph-partitioning) | [Chapter 12: Distributed Systems](chapters/12-advanced-topics-distributed-systems/index.md)
+**See:** [Glossary: Graph Partitioning](glossary.md#graph-partitioning) | [Chapter 14: Distributed Systems](chapters/14-advanced-topics-distributed-systems/index.md)
 
 ### What is link prediction?
 
@@ -506,7 +506,7 @@ Link prediction algorithms predict likely future connections between nodes based
 
 **Example:** LinkedIn's "People You May Know" uses link prediction, analyzing mutual connections, shared employers, and profile similarity to suggest connections.
 
-**See:** [Glossary: Link Prediction](glossary.md#link-prediction) | [Chapter 12: Advanced Topics](chapters/12-advanced-topics-distributed-systems/index.md)
+**See:** [Glossary: Link Prediction](glossary.md#link-prediction) | [Chapter 14: Advanced Topics](chapters/14-advanced-topics-distributed-systems/index.md)
 
 ### How does replication work in graph databases?
 
@@ -514,7 +514,7 @@ Replication copies data across multiple database instances for redundancy, avail
 
 **Example:** A graph database replicates across three data centers (US, Europe, Asia) so regional users read from local replicas with low latency, while writes sync across all replicas.
 
-**See:** [Glossary: Replication](glossary.md#replication) | [Chapter 12: Distributed Systems](chapters/12-advanced-topics-distributed-systems/index.md)
+**See:** [Glossary: Replication](glossary.md#replication) | [Chapter 14: Distributed Systems](chapters/14-advanced-topics-distributed-systems/index.md)
 
 ### What are real-time analytics on graphs?
 
@@ -522,7 +522,7 @@ Real-time analytics deliver query results with minimal delay, enabling immediate
 
 **Example:** A fraud detection system analyzes transaction graphs in real-time, alerting on suspicious patterns (rapid money movement through account networks) within seconds of occurrence.
 
-**See:** [Glossary: Real-Time Analytics](glossary.md#real-time-analytics) | [Chapter 12: Advanced Topics](chapters/12-advanced-topics-distributed-systems/index.md)
+**See:** [Glossary: Real-Time Analytics](glossary.md#real-time-analytics) | [Chapter 14: Advanced Topics](chapters/14-advanced-topics-distributed-systems/index.md)
 
 ### What is the difference between OLTP and OLAP for graphs?
 

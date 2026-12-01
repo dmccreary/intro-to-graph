@@ -288,47 +288,47 @@
 - **UI Elements:** 2
 - **Difficulty:** Medium
 
-## Chapter 12: Advanced Topics Distributed Systems
+## Chapter 14: Advanced Topics Distributed Systems
 
 **Total elements:** 7
 
-### [CAP Theorem Triangle Interactive Infographic](../chapters/12-advanced-topics-distributed-systems/index.md#diagram-cap-theorem-triangle-interactive-infographic)
+### [CAP Theorem Triangle Interactive Infographic](../chapters/14-advanced-topics-distributed-systems/index.md#diagram-cap-theorem-triangle-interactive-infographic)
 - **Type:** Diagram
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 6
 - **Difficulty:** Medium
 
-### [Distributed Graph Database Architecture Diagram](../chapters/12-advanced-topics-distributed-systems/index.md#diagram-distributed-graph-database-architecture-diagram)
+### [Distributed Graph Database Architecture Diagram](../chapters/14-advanced-topics-distributed-systems/index.md#diagram-distributed-graph-database-architecture-diagram)
 - **Type:** Diagram
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 0
 - **Difficulty:** Easy
 
-### [Graph Partitioning Visualization MicroSim](../chapters/12-advanced-topics-distributed-systems/index.md#diagram-graph-partitioning-visualization-microsim)
+### [Graph Partitioning Visualization MicroSim](../chapters/14-advanced-topics-distributed-systems/index.md#diagram-graph-partitioning-visualization-microsim)
 - **Type:** Microsim
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 12
 - **Difficulty:** Hard
 
-### [Interactive Graph Visualization Dashboard](../chapters/12-advanced-topics-distributed-systems/index.md#diagram-interactive-graph-visualization-dashboard)
+### [Interactive Graph Visualization Dashboard](../chapters/14-advanced-topics-distributed-systems/index.md#diagram-interactive-graph-visualization-dashboard)
 - **Type:** Unknown
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 26
 - **Difficulty:** Hard
 
-### [Real-Time vs Batch Processing Workflow Diagram](../chapters/12-advanced-topics-distributed-systems/index.md#diagram-real-time-vs-batch-processing-workflow-diagram)
+### [Real-Time vs Batch Processing Workflow Diagram](../chapters/14-advanced-topics-distributed-systems/index.md#diagram-real-time-vs-batch-processing-workflow-diagram)
 - **Type:** Diagram
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 1
 - **Difficulty:** Medium
 
-### [Replication Consistency Timeline Diagram](../chapters/12-advanced-topics-distributed-systems/index.md#diagram-replication-consistency-timeline-diagram)
+### [Replication Consistency Timeline Diagram](../chapters/14-advanced-topics-distributed-systems/index.md#diagram-replication-consistency-timeline-diagram)
 - **Type:** Diagram
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 0
 - **Difficulty:** Easy
 
-### [Sharding Strategy Comparison Diagram](../chapters/12-advanced-topics-distributed-systems/index.md#diagram-sharding-strategy-comparison-diagram)
+### [Sharding Strategy Comparison Diagram](../chapters/14-advanced-topics-distributed-systems/index.md#diagram-sharding-strategy-comparison-diagram)
 - **Type:** Diagram
 - **Bloom's Taxonomy:** Not specified
 - **UI Elements:** 2

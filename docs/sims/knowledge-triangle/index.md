@@ -1,9 +1,9 @@
 ---
 title: Knowledge Triangle
 description: A MicroSim visualizing the three layers of data transformation - from raw binary data to connected knowledge graphs.
-image: /sims/knowledge-triangle/knowledge-triangle.png
-og:image: /sims/knowledge-triangle/knowledge-triangle.png
-twitter:image: /sims/knowledge-triangle/knowledge-triangle.png
+image: sims/knowledge-triangle/version-1.png
+og:image: sims/knowledge-triangle/version-1.png
+twitter:image: sims/knowledge-triangle/version-1.png
 social:
    cards: false
 ---

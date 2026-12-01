@@ -193,4 +193,4 @@ Test your understanding of graph database applications in highly regulated indus
 **Next Steps:**
 - Review [Chapter Content](index.md) for financial and healthcare applications
 - Practice designing compliance and healthcare graphs
-- Continue to [Chapter 12: Advanced Topics and Distributed Systems](../12-advanced-topics-distributed-systems/index.md)
+- Continue to [Chapter 14: Advanced Topics and Distributed Systems](../14-advanced-topics-distributed-systems/index.md)

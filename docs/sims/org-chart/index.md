@@ -1,9 +1,11 @@
 ---
 title: Organization Chart Visualization
 description: Interactive hierarchical organization chart demonstrating graph visualization with adjustable employee count and compact title-only view mode.
-image: org-chart.png
-og:image: org-chart.png
+image: sims/org-chart/org-chart.png
+og:image: sims/org-chart/org-chart.png
 quality_score: 100
+social:
+    cards: false
 ---
 
 # Organization Chart Visualization

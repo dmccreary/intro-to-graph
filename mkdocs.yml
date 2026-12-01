@@ -46,9 +46,8 @@ nav:
     - Ch 11 - Financial and Healthcare:
       - Content: chapters/11-financial-healthcare-regulatory/index.md
       - Quiz: chapters/11-financial-healthcare-regulatory/quiz.md
-    - Ch 12 - Graph Rule Engines:
-      - Content: chapters/12-graph-rule-engines/index.md
-      - Quiz: chapters/12-graph-rule-engines/quiz.md
+    - Ch 13 - Graph Rule Engines:
+      - Content: chapters/13-graph-rule-engines/index.md
     - Ch 14 - Advanced Topics:
       - Content: chapters/14-advanced-topics-distributed-systems/index.md
       - Quiz: chapters/14-advanced-topics-distributed-systems/quiz.md
@@ -85,14 +84,18 @@ nav:
   - Stories:
     - List of Stories: stories/index.md
     - The Neighborhood Walk: stories/neighborhood-walk/index.md
+    - The Jellyfish and the Flatworm: stories/jellyfish-and-flatworm/index.md
 
   - Prompts:
     - prompts/index.md
     - prompts/chapter-06-content.md
     - prompts/the-neighborhood-walk.md
+    - prompts/graph-algo-layout-microsim.md
   - Instructor's Guide:
     - instructors-guide/index.md
     - Step-by-Step Graph Animation: instructors-guide/creating-a-step-by-step-graph-animation.md
+  - Notes:
+    - Knowledge Types: notes/knowledge-types.md
   - Glossary: glossary.md
   - How We Built This Site: how-we-built-this-site.md
   - References: references.md
@@ -104,6 +107,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo.png
@@ -127,8 +132,13 @@ plugins:
   - search
   - social
 
+exclude_docs: |
+  **/*TODO*.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 markdown_extensions:
   # Order is important!
