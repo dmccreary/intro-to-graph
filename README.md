@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/intro-to-graph/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Fintro--to--graph-blue?logo=github)](https://github.com/dmccreary/intro-to-graph)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -16,7 +17,7 @@ Visit the interactive textbook at: **[https://dmccreary.github.io/intro-to-graph
 
 ## Overview
 
-This is an **intelligent textbook** for teaching "Introduction to Graph Databases" designed for undergraduate (junior/senior) and graduate introductory-level students. Built using MkDocs with the Material theme, it incorporates a comprehensive **learning graph** - a directed acyclic graph (DAG) of 200 interconnected concepts that forms the knowledge architecture for the course.
+This is an **intelligent textbook** for teaching "Introduction to Graph Databases" designed for undergraduate (junior/senior) and graduate introductory-level students. Built using MkDocs with the Material theme (it also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), it incorporates a comprehensive **learning graph** - a directed acyclic graph (DAG) of 200 interconnected concepts that forms the knowledge architecture for the course.
 
 The textbook covers graph databases as powerful tools for representing, querying, and analyzing highly connected information. Students learn why traditional relational databases struggle with modern relationship-heavy data, and how **Labeled Property Graph (LPG)** databases treat relationships as first-class citizens with types, attributes, directionality, and semantics.
 
@@ -132,6 +133,7 @@ conda deactivate
 conda create -n mkdocs python=3
 conda activate mkdocs
 pip install mkdocs "mkdocs-material[imaging]"
+pip install zensical   # the new, Rust-based builder
 ```
 
 **Mac Users:** For Material social imaging features, install additional libraries:
@@ -149,23 +151,23 @@ Build the site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 Serve locally with live reload (recommended for development):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch. **Note:** This does NOT commit source changes to git - always commit separately.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Working with the Learning Graph
 
@@ -331,6 +333,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful, feature-rich theme by Martin Donath
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis-network](https://visjs.org/)** - Network visualization library for learning graphs
 - **[Python](https://www.python.org/)** community - Data processing and analysis tools
 - **[Claude AI](https://claude.ai)** by Anthropic - AI-assisted content generation and intelligent textbook development
